@@ -58,26 +58,33 @@ const formSubmitted = async (event) => {
 ###### Learning progress
 
 - [x] **Installation / setup**
-        - Installing svelte for first time
-        - Inspecting base files and setup 
+
+        Installing svelte for the first time
+        Inspecting base files and setup 
 
 - [x] **Bind an input**
+
         - Bind a value of search into an input field
 
 - [x] **DOM Events**
+
         - Manipulate the dom with new results (gif)
 
 - [x] **Conditional Rendering**
+
         - Show loading screen if loading is true else, hide it 
 
 - [x] **Async Request**
+
         - Fetch data and wait for the data for being fetched
 
-- [x] Iterate over data
-        -  New results are in a for each loop, which results into a page of result of gifs
+- [x] **Iterate over data**
+
+        -  New results are in a for each loop, which results in a page of result of gifs
 
 
-- [x] Deploy with surge
+- [x] **Deploy with surge**
+
         - Introduction with surge
         - Deploying my first website with surge
 
