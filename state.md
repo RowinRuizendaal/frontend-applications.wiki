@@ -1,10 +1,10 @@
 ## Svelte state management
 
-### What is an lifecycle
+### What is a state
 
-'In early JavaScript frameworks like Angular JS, it was common to have all the state in your application embedded inside routes, services, controllers, local storage, and session storage. This practice soon became awkward due to the fact that as applications got larger, it got hard to keep track of what was being stored where. Improvement came in the form of state management libraries such as Redux and Vuex.
+'In early JavaScript frameworks like Angular JS, it was common to have all the state in your application embedded inside routes, services, controllers, local storage, and session storage. This practice soon became awkward due to the fact that as applications got larger, it got hard to keep track of what was being stored where. The improvement came in the form of state management libraries such as Redux and Vuex.
 
-Newer frameworks like Svelte have taken a more simplistic approach to state management – eliminating the need to install libraries and instead offering stores that manage state within the framework. In this blog post, we’ll go through how Svelte manages and handles state in an application.'
+Newer frameworks like Svelte have taken a more simplistic approach to state management – eliminating the need to install libraries and instead of offering stores that manage state within the framework. In this blog post, we’ll go through how Svelte manages and handles state in an application.'
 
 ### Context in Svelte
 
@@ -24,9 +24,9 @@ import { getContext } from "svelte";
 const thisObject = getContext("thisKey");
 ```
 
-### Working with Svelete stores
+### Working with Svelte stores
 
-As an app increases in size, it tends to increase in complexity. At this point, it’s not a great idea to nest certain parts of the app’s state in the app’s component hierarchy. You’ll have some properties that need to be accessed by different components. Svelte handles this type of property via stores – a store is an object that holds a value and allows you to be notified of when that value changes. Svelte has two kind of stores for handling state in applications: writable and readable stores.
+As an app increases in size, it tends to increase in complexity. At this point, it’s not a great idea to nest certain parts of the app’s state in the app’s component hierarchy. You’ll have some properties that need to be accessed by different components. Svelte handles this type of property via stores – a store is an object that holds a value and allows you to be notified of when that value changes. Svelte has two kinds of stores for handling state in applications: writable and readable stores.
 
 ### Writeable stores
 
