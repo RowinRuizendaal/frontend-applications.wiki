@@ -1,8 +1,31 @@
 ## First Svelte application(s)
 
+### Learning svelte from the tutorial website
+
+Before making a assingment with the framework I decided to complete the tutoirtal on the offical svelte website that you can find here [svelte](https://svelte.dev/tutorial/basics)
+
+what the tutorial covered:
+
+- Introduction
+- Reactivity
+- Props
+- Logic
+- Events
+- Bindings
+- Lifecycle
+- Stores
+- Motion
+- Transitions
+- Animations
+- Actions
+- Classes
+- Component composition
+- Context API
+- Special Elements
+- Module context
+- Debugging
 
 #### Svelte application with API from Giphy
-
 
 ##### Introduction to use svelte as a single app
 
@@ -44,7 +67,7 @@ const formSubmitted = async (event) => {
 </form>
 
 {#if loading}
-<img src="https://i.pinimg.com/originals/3f/2c/97/3f2c979b214d06e9caab8ba8326864f3.gif" alt="Loading">	
+<img src="https://i.pinimg.com/originals/3f/2c/97/3f2c979b214d06e9caab8ba8326864f3.gif" alt="Loading">
 {/if}
 
 <div class="results">
@@ -57,28 +80,22 @@ const formSubmitted = async (event) => {
 
 ###### Learning progress
 
-- [x] **Installation / setup**
-        - Installing svelte for first time
-        - Inspecting base files and setup 
+- [x] **Installation / setup** - Installing svelte for first time - Inspecting base files and setup
 
-- [x] **Bind an input**
-        - Bind a value of search into an input field
+- [x] **Bind an input** - Bind a value of search into an input field
 
-- [x] **DOM Events**
-        - Manipulate the dom with new results (gif)
+- [x] **DOM Events** - Manipulate the dom with new results (gif)
 
-- [x] **Conditional Rendering**
-        - Show loading screen if loading is true else, hide it 
+- [x] **Conditional Rendering** - Show loading screen if loading is true else, hide it
 
-- [x] **Async Request**
-        - Fetch data and wait for the data for being fetched
+- [x] **Async Request** - Fetch data and wait for the data for being fetched
 
-- [x] Iterate over data
-        -  New results are in a for each loop, which results into a page of result of gifs
+- [x] Iterate over data - New results are in a for each loop, which results into a page of result of gifs
 
+- [x] Deploy with surge - Introduction with surge - Deploying my first website with surge
 
-- [x] Deploy with surge
-        - Introduction with surge
-        - Deploying my first website with surge
+[Live demo](http://descriptive-mark.surge.sh/)
 
-[Live demo](http://descriptive-mark.surge.sh/)        
+#### Sources
+
+https://www.youtube.com/watch?v=13L02Co52Dc&ab_channel=CodingGarden
