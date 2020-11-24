@@ -2,7 +2,7 @@
 
 ### Learning svelte from the tutorial website
 
-Before making a assingment with the framework I decided to complete the tutoirtal on the offical svelte website that you can find here [svelte](https://svelte.dev/tutorial/basics)
+Before making an assignment with the framework I decided to complete the tutorial on the official svelte website that you can find here [svelte](https://svelte.dev/tutorial/basics)
 
 what the tutorial covered:
 
@@ -27,7 +27,7 @@ what the tutorial covered:
 
 #### Svelte application with API from Giphy
 
-##### Introduction to use svelte as a single app
+##### Introduction to using svelte as a single app
 
 ```js
 <script>
@@ -90,7 +90,7 @@ const formSubmitted = async (event) => {
 
 - [x] **Async Request** - Fetch data and wait for the data for being fetched
 
-- [x] Iterate over data - New results are in a for each loop, which results into a page of result of gifs
+- [x] Iterate over data - New results are in a for each loop, which results in a page of result of gifs
 
 - [x] Deploy with surge - Introduction with surge - Deploying my first website with surge
 
