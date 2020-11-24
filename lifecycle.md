@@ -1,10 +1,10 @@
 ## Svelte lifecycle
 
-### What is an lifecycle
+### What is a lifecycle
 
-'Every component has a lifecycle that starts when it is created, and ends when it is destroyed. There are a handful of functions that allow you to run code at key moments during that lifecycle.'
+'Every component has a lifecycle that starts when it is created and ends when it is destroyed. There are a handful of functions that allow you to run code at key moments during that lifecycle.'
 
-### Diffrent kind of Lifecycle
+### Different kind of Lifecycle
 
 - OnMount
 - OnDestroy
@@ -43,7 +43,7 @@ The one you'll use most frequently is onMount, which runs after the component is
 
 ### OnDestroy
 
-To run code when your component is destroyed, use onDestroy. For example, we can add a setInterval function when our component initialises, and clean it up when it's no longer relevant. Doing so prevents memory leaks.
+To run code when your component is destroyed, use onDestroy. For example, we can add a setInterval function when our component initializes, and clean it up when it's no longer relevant. Doing so prevents memory leaks.
 
 App.svelte
 
@@ -87,7 +87,7 @@ afterUpdate(() => {
 
 ### Tick
 
-The tick function is unlike other lifecycle functions in that you can call it any time, not just when the component first initialises. It returns a promise that resolves as soon as any pending state changes have been applied to the DOM (or immediately, if there are no pending state changes).
+The tick function is unlike other lifecycle functions in that you can call it any time, not just when the component first initializes. It returns a promise that resolves as soon as any pending state changes have been applied to the DOM (or immediately, if there are no pending state changes).
 
 ```js
 import { tick } from "svelte";
