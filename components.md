@@ -1,6 +1,6 @@
 ## Svelte components
 
-### What is an component?
+### What is a component?
 
 'Component frameworks are sets of well-defined interfaces that establish the protocols for component cooperation within the framework. These protocols are used by component developers to ensure the interoperability of their components within the scope of a given framework.'
 
@@ -38,7 +38,7 @@ App.svelte
 {/if}
 ```
 
-We import the componenets that we want to use inside the app and we have a dropdown with a foreach and an if, decided on the color that we pick, an componenet will handle the rest for us, have a look at the components:
+We import the components that we want to use inside the app and we have a dropdown with a for each and an if, decided on the color that we pick, a component will handle the rest for us, have a look at the components:
 
 BlueThing.svelte
 
@@ -70,7 +70,7 @@ RedThing.svelte
 <strong>red thing</strong>
 ```
 
-### Using componenets in my own code
+### Using components in my own code
 
 App.svelte
 
