@@ -1,6 +1,6 @@
 ### benefits of using the svelte framework
 
-- Less code is being needed for it actually work
+- Less code is being needed for it actually works
 - Truly reactive
 
 ### Less code example
@@ -44,7 +44,7 @@ export default () => {
 };
 ```
 
-As we can see Svelte is doing much better then react in using the code
+As we can see Svelte is doing much better than react in using the code
 
 
 ### Reactivity
