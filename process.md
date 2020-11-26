@@ -89,6 +89,8 @@ Making global variables
 wich can be used in any component
 
 
+
+
 So i've asked Gijs about what I can use to update the map with the new data that I was receiving from the button presses, he gave me the solutions to have a look at the:
 [createEventDispatcher](https://svelte.dev/tutorial/component-events) which allows me to run events in other components.
 
@@ -145,5 +147,7 @@ dots.svelte
 ```
 
 So with this update pattern I was able to make dots appear and dissepear based on the buttons that the user clicked, This part took me langer then I expected because I haven't worked with this ever, even not in Vue and learning it like this took a long time to understand what was going on.
+
+
 
 
