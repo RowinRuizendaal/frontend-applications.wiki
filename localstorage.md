@@ -1,6 +1,6 @@
 ### Localstorage
 
-So after laurens shoed us how localstorage worked, I've decided to implement this in my own application.
+So after Laurens showed us how local storage worked, I've decided to implement this in my own application.
 
 ```js
   const fetchData = async () => {
@@ -17,8 +17,8 @@ So after laurens shoed us how localstorage worked, I've decided to implement thi
   }
 ```
 
-This function checks if there is any localstorage named plotData if so, the plotdata will be filled up from the localstorage item, if the item does not exist we will fetch data and store it into an item named : 'plotData'
+This function checks if there is any local storage named plotData if so, the plotdata will be filled up from the local storage item, if the item does not exist we will fetch data and store it into an item named: 'plotData'
 
 ![localstorage](https://raw.githubusercontent.com/wiki/RowinRuizendaal/functional-programming/assets/localstorage.png)
 
-Results in browser for the localstorage ^
+Results in the browser for the local storage ^
